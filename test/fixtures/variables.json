@@ -1,0 +1,72 @@
+{
+  "status": 200,
+  "error": false,
+  "meta": {
+    "variables": {
+      "VariableID:1:1": {
+        "id": "VariableID:1:1",
+        "name": "color/brand/500",
+        "key": "k1",
+        "variableCollectionId": "VariableCollectionId:1:1",
+        "resolvedType": "COLOR",
+        "valuesByMode": { "1:0": { "r": 1, "g": 0, "b": 0, "a": 1 } },
+        "description": "Brand red 500",
+        "hiddenFromPublishing": false
+      },
+      "VariableID:1:2": {
+        "id": "VariableID:1:2",
+        "name": "spacing/sm",
+        "key": "k2",
+        "variableCollectionId": "VariableCollectionId:1:1",
+        "resolvedType": "FLOAT",
+        "valuesByMode": { "1:0": 4 },
+        "hiddenFromPublishing": false
+      },
+      "VariableID:1:3": {
+        "id": "VariableID:1:3",
+        "name": "internal/debug-flag",
+        "key": "k3",
+        "variableCollectionId": "VariableCollectionId:1:1",
+        "resolvedType": "BOOLEAN",
+        "valuesByMode": { "1:0": true },
+        "hiddenFromPublishing": false
+      },
+      "VariableID:1:4": {
+        "id": "VariableID:1:4",
+        "name": "internal/hidden-token",
+        "key": "k4",
+        "variableCollectionId": "VariableCollectionId:1:1",
+        "resolvedType": "COLOR",
+        "valuesByMode": { "1:0": { "r": 1, "g": 1, "b": 1, "a": 1 } },
+        "hiddenFromPublishing": true
+      },
+      "VariableID:2:1": {
+        "id": "VariableID:2:1",
+        "name": "color/action/primary",
+        "key": "k5",
+        "variableCollectionId": "VariableCollectionId:2:1",
+        "resolvedType": "COLOR",
+        "valuesByMode": { "2:0": { "type": "VARIABLE_ALIAS", "id": "VariableID:1:1" } },
+        "hiddenFromPublishing": false
+      }
+    },
+    "variableCollections": {
+      "VariableCollectionId:1:1": {
+        "id": "VariableCollectionId:1:1",
+        "name": "Primitives",
+        "key": "c1",
+        "modes": [{ "modeId": "1:0", "name": "Value" }],
+        "defaultModeId": "1:0",
+        "variableIds": ["VariableID:1:1", "VariableID:1:2", "VariableID:1:3", "VariableID:1:4"]
+      },
+      "VariableCollectionId:2:1": {
+        "id": "VariableCollectionId:2:1",
+        "name": "Semantic",
+        "key": "c2",
+        "modes": [{ "modeId": "2:0", "name": "Value" }],
+        "defaultModeId": "2:0",
+        "variableIds": ["VariableID:2:1"]
+      }
+    }
+  }
+}

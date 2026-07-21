@@ -1,0 +1,44 @@
+{
+  "name": "@aiuxmasters/figma-tokens-sync",
+  "version": "0.1.0",
+  "description": "Pull a Figma file's local Variables into a DTCG design-tokens JSON file, ready for @aiuxmasters/token-sync",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "figma-tokens-sync": "./dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts src/cli.ts --format esm --dts --clean",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "figma",
+    "design-tokens",
+    "dtcg",
+    "figma-variables"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aiuxmasters/figma-tokens-sync.git"
+  },
+  "dependencies": {
+    "commander": "^12.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
